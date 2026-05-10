@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
-dashboard_data/
+# dashboard_data tracked in git so Streamlit Cloud can serve it without preprocessing
 raw_data/*.zip
 raw_data/*.parquet
 *.egg-info/

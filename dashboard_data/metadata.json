@@ -1,0 +1,21 @@
+{
+  "n_rows": 23138330,
+  "n_dates": 4840,
+  "date_start": "2006-02-02",
+  "date_end": "2025-04-29",
+  "features": [
+    "hret_l252_to_l127",
+    "hret_l126_to_l22",
+    "hret_l21_to_l6",
+    "hret_l5",
+    "hret_l4",
+    "hret_l3",
+    "hret_l2",
+    "hret_l1",
+    "hvol",
+    "vol",
+    "dvol",
+    "l1vwap"
+  ],
+  "target": "f1ret_vwap"
+}
