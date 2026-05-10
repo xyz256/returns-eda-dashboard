@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dashboard_data/
+raw_data/*.zip
+raw_data/*.parquet
+*.egg-info/
+.ipynb_checkpoints/
